@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Look 4K IPTV - تحميل التطبيق وطلب الاشتراك</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c2461 0%, #1e3799 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #4bcffa;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #4bcffa, #575fcf);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #d2dae2;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        .app-info {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .download-section {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #4bcffa;
+            border-bottom: 2px solid #4bcffa;
+            padding-bottom: 10px;
+        }
+        
+        .features {
+            list-style-type: none;
+            margin-top: 20px;
+        }
+        
+        .features li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.1rem;
+        }
+        
+        .features li:last-child {
+            border-bottom: none;
+        }
+        
+        .features li i {
+            color: #4bcffa;
+            margin-left: 10px;
+        }
+        
+        .download-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .download-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #575fcf, #4bcffa);
+            color: white;
+            text-decoration: none;
+            padding: 18px 25px;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(75, 207, 250, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(75, 207, 250, 0.4);
+        }
+        
+        .download-btn i {
+            margin-left: 10px;
+            font-size: 1.5rem;
+        }
+        
+        .android-btn {
+            background: linear-gradient(to right, #00b894, #00cec9);
+            box-shadow: 0 5px 15px rgba(0, 184, 148, 0.3);
+        }
+        
+        .android-btn:hover {
+            box-shadow: 0 10px 20px rgba(0, 184, 148, 0.4);
+        }
+        
+        .whatsapp-section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .whatsapp-form {
+            max-width: 600px;
+            margin: 30px auto 0;
+        }
+        
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+        
+        label {
+            text-align: right;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        input {
+            padding: 16px;
+            border-radius: 10px;
+            border: none;
+            background: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            text-align: right;
+        }
+        
+        input:focus {
+            outline: 2px solid #4bcffa;
+        }
+        
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #25D366, #128C7E);
+            color: white;
+            text-decoration: none;
+            padding: 18px 35px;
+            border-radius: 12px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            width: 100%;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn i {
+            margin-left: 10px;
+            font-size: 1.5rem;
+        }
+        
+        .instructions {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .instructions ol {
+            margin-right: 20px;
+            margin-top: 15px;
+        }
+        
+        .instructions li {
+            padding: 10px 0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #d2dae2;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* زر الواتساب العائم */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.5);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.7);
+        }
+        
+        .whatsapp-float .phone-number {
+            position: absolute;
+            right: 80px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-size: 1rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .whatsapp-float:hover .phone-number {
+            opacity: 1;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .app-info, .download-section {
+                min-width: 100%;
+            }
+            
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+                bottom: 20px;
+                left: 20px;
+            }
+        }
+        
+        .success-message {
+            background: rgba(46, 213, 115, 0.2);
+            border: 1px solid rgba(46, 213, 115, 0.5);
+            color: #2ed573;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .whatsapp-direct {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(37, 211, 102, 0.1);
+            border-radius: 10px;
+            border: 1px solid rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-direct p {
+            margin-bottom: 10px;
+        }
+        
+        .whatsapp-direct-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(to right, #25D366, #128C7E);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-direct-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-direct-btn i {
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/905375090593" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="phone-number">تواصل معنا: 05375090593</span>
+    </a>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-tv"></i>
+            </div>
+            <h1>Look 4K IPTV</h1>
+            <p class="subtitle">
+                تجربة مشاهدة استثنائية بتقنية 4K مع آلاف القنوات والأفلام والمسلسلات من جميع أنحاء العالم. حمّل التطبيق الآن واستمتع بأفضل خدمة IPTV في العالم العربي.
+            </p>
+        </header>
+        
+        <div class="main-content">
+            <div class="app-info">
+                <h2>مميزات التطبيق</h2>
+                <ul class="features">
+                    <li><i class="fas fa-check-circle"></i> جودة عرض تصل إلى 4K UHD</li>
+                    <li><i class="fas fa-check-circle"></i> آلاف القنوات العالمية والعربية</li>
+                    <li><i class="fas fa-check-circle"></i> مكتبة ضخمة من الأفلام والمسلسلات</li>
+                    <li><i class="fas fa-check-circle"></i> دعم للبث المباشر والفوديو</li>
+                    <li><i class="fas fa-check-circle"></i> واجهة مستخدم عربية سهلة</li>
+                    <li><i class="fas fa-check-circle"></i> دعم التقنية الحديثة مثل HDR و Dolby Audio</li>
+                    <li><i class="fas fa-check-circle"></i> تحديث مستمر للمحتوى والوظائف</li>
+                </ul>
+            </div>
+            
+            <div class="download-section">
+                <h2>تحميل التطبيق</h2>
+                <p>يمكنك تحميل تطبيق Look 4K IPTV على جهازك الآن. اختر النظام المناسب لجهازك:</p>
+                
+                <div class="download-buttons">
+                    <a href="https://www.mediafire.com/file/bf89no7jh0thl0c/LOOK+4K_7.4_APKPure.apk/file?dkey=c1s55eiea5l&r=671" class="download-btn android-btn" target="_blank">
+                        <i class="fab fa-android"></i>
+                        تحميل للإندرويد (APK)
+                    </a>
+                    
+                    <a href="#" class="download-btn">
+                        <i class="fas fa-download"></i>
+                        تحميل لنظام iOS
+                    </a>
+                    
+                    <a href="#" class="download-btn">
+                        <i class="fas fa-desktop"></i>
+                        تحميل للكمبيوتر (Windows)
+                    </a>
+                </div>
+                
+                <div style="margin-top: 30px; padding: 15px; background: rgba(255, 255, 255, 0.05); border-radius: 10px;">
+                    <h3><i class="fas fa-info-circle"></i> ملاحظة هامة</h3>
+                    <p style="margin-top: 10px;">بعد تحميل التطبيق، ستحتاج إلى اشتراك مفعل لمشاهدة المحتوى. يمكنك طلب الاشتراك عبر واتساب باستخدام النموذج أدناه أو النقر على زر الواتساب العائم.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="whatsapp-section">
+            <h2>طلب اشتراك عبر واتساب</h2>
+            <p>أدخل رقم هاتفك وسنتواصل معك على واتساب لتفعيل اشتراكك وتقديم الدعم الفني</p>
+            
+            <form class="whatsapp-form" id="whatsappForm">
+                <div class="input-group">
+                    <label for="phone">رقم الهاتف (مع رمز الدولة)</label>
+                    <input type="tel" id="phone" placeholder="مثال: 966501234567" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="name">اسمك (اختياري)</label>
+                    <input type="text" id="name" placeholder="أدخل اسمك">
+                </div>
+                
+                <button type="submit" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    ارسل رقمي على واتساب لطلب الاشتراك
+                </button>
+                
+                <div id="successMessage" class="success-message">
+                    تم إرسال رقمك بنجاح! سنتواصل معك على واتساب قريبًا.
+                </div>
+            </form>
+            
+            <div class="whatsapp-direct">
+                <p><strong>للتواصل المباشر:</strong> يمكنك النقر على زر الواتساب الأخضر في الزاوية السفلية اليسرى للتواصل معنا مباشرة على الرقم: <strong>05375090593</strong></p>
+                <a href="https://wa.me/905375090593?text=مرحباً، أود الحصول على اشتراك Look 4K IPTV" class="whatsapp-direct-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    تواصل مباشر مع الدعم
+                </a>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h2>خطوات الحصول على الاشتراك</h2>
+            <ol>
+                <li>قم بتحميل التطبيق على جهازك باستخدام أحد الأزرار أعلاه</li>
+                <li>أدخل رقم هاتفك في النموذج أعلاه واضغط على زر "ارسل رقمي على واتساب"</li>
+                <li>سنتواصل معك على واتساب لتأكيد طلبك وتزويدك بباقة الاشتراك المناسبة</li>
+                <li>سنقوم بإرسال بيانات الدخول إلى التطبيق بعد تأكيد الاشتراك</li>
+                <li>استمتع بمشاهدة آلاف القنوات والأفلام بجودة عالية</li>
+            </ol>
+        </div>
+        
+        <footer>
+            <p>Look 4K IPTV &copy; 2023 - جميع الحقوق محفوظة</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-headset"></i>
+                    <span>الدعم الفني متاح 24/7 على واتساب</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>رقم الواتساب: 05375090593</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <span>مدة الاشتراك: شهر، 3 شهور، سنة</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const phone = document.getElementById('phone').value;
+            const name = document.getElementById('name').value || 'عميل Look 4K IPTV';
+            
+            // تنظيف رقم الهاتف من المسافات والرموز
+            const cleanPhone = phone.replace(/\s+/g, '').replace(/[+\-()]/g, '');
+            
+            // رسالة واتساب مخصصة
+            const message = `مرحبا، أنا ${name}، أود الحصول على اشتراك Look 4K IPTV. رقمي هو: ${phone}`;
+            
+            // إنشاء رابط واتساب
+            const whatsappUrl = `https://wa.me/905375090593?text=${encodeURIComponent(message)}`;
+            
+            // فتح واتساب في نافذة جديدة
+            window.open(whatsappUrl, '_blank');
+            
+            // عرض رسالة النجاح
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // إعادة تعيين النموذج
+            setTimeout(() => {
+                document.getElementById('whatsappForm').reset();
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+        });
+        
+        // إضافة تأثيرات للروابط
+        document.querySelectorAll('.download-btn:not(.android-btn)').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('سيبدأ التحميل قريباً... في النسخة الحقيقية، سيتم توجيهك لرابط التحميل.');
+            });
+        });
+    </script>
+</body>
+</html>
